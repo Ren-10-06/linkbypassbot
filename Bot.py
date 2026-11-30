@@ -2,7 +2,7 @@
 #   LINK BYPASSER BOT v1
 #   Developed by Ren
 # ═══════════════════════════════════════════
-BOT_TOKEN = "APKA_BOT_TOKEN"   # <-- paste your token here
+BOT_TOKEN = " " 
 # ═══════════════════════════════════════════
 
 import os
