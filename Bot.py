@@ -2,7 +2,7 @@
 #   LINK BYPASSER BOT v1
 #   Developed by Ren
 # ═══════════════════════════════════════════
-BOT_TOKEN = "" 
+BOT_TOKEN = "8958235759:AAGDenbTO96q4lFRvYN4SSkE5_Avee0m5Zw" 
 # ═══════════════════════════════════════════
 
 import os
